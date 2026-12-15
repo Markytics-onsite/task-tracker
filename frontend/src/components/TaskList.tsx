@@ -45,6 +45,17 @@ function TaskList() {
 
   return (
     <div className="task-list">
+          {updateStatus.isError && (
+      <div className="task-message task-error">
+        Error updating task: {updateStatus.error.message}
+      </div>
+    )}
+
+    {deleteTask.isError && (
+      <div className="task-message task-error">
+        Error deleting task: {deleteTask.error.message}
+      </div>
+    )}
       {tasks.map((task) => (
         <article className="task-card" key={task.id}>
           <div className="task-card-content">
