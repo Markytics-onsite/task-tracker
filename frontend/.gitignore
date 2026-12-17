@@ -31,6 +31,7 @@ __pycache__/
 # Environment variables
 .env
 .env.*
+!.env.example
 
 # Python virtual environments
 backend/venv/
